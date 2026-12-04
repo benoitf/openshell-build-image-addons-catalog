@@ -6,9 +6,9 @@
       "category": "agents",
       "description": "Claude Code CLI with the Claude Agent ACP adapter.",
       "icon": "icons/claude.svg",
-      "version": "2.1.286",
-      "commit": "a5cabd14808ec154e5e45166496cd3ec19c516cd",
-      "image": "ghcr.io/openkaiden/openshell-build-image-addons-claude@sha256:eb2d6a6776abe277e58deb38ecd24c48b601ce11bd0f4a1569b9f17fb394bb9c",
+      "version": "${ADDON_VERSION:?Set ADDON_VERSION from addon.yaml}",
+      "commit": "4b6e03dd2353e9b32e1e962a7e99ad0ed67a0a95",
+      "image": "ghcr.io/openkaiden/openshell-build-image-addons-claude@sha256:094c35f5d5c5a8c77c77c1dbba2f52a92856d76dd13462a82193946928768239",
       "libc": [
         "glibc",
         "musl"
@@ -20,9 +20,9 @@
       "category": "agents",
       "description": "OpenAI Codex CLI with the Codex ACP adapter.",
       "icon": null,
-      "version": "0.159.3",
-      "commit": "a5cabd14808ec154e5e45166496cd3ec19c516cd",
-      "image": "ghcr.io/openkaiden/openshell-build-image-addons-codex@sha256:0112e640b61bcb9ae726a7b5578515d16b8a04f60c94799e0676a7630a96ddc7",
+      "version": "${ADDON_VERSION:?Set ADDON_VERSION from addon.yaml}",
+      "commit": "4b6e03dd2353e9b32e1e962a7e99ad0ed67a0a95",
+      "image": "ghcr.io/openkaiden/openshell-build-image-addons-codex@sha256:edb6fcd404f5d6e7adeb2c182bf54d4b1ec00ca5468806a9033af56a2dd9bdb6",
       "libc": [
         "glibc",
         "musl"
@@ -34,9 +34,9 @@
       "category": "agents",
       "description": "OpenCode AI coding agent CLI.",
       "icon": "icons/opencode.svg",
-      "version": "2.2.5",
-      "commit": "a5cabd14808ec154e5e45166496cd3ec19c516cd",
-      "image": "ghcr.io/openkaiden/openshell-build-image-addons-opencode@sha256:373c0a5ca2a1a520d5e423bc82b950703a3da8e70078ce65598b30b243af7eb5",
+      "version": "${ADDON_VERSION:?Set ADDON_VERSION from addon.yaml}",
+      "commit": "4b6e03dd2353e9b32e1e962a7e99ad0ed67a0a95",
+      "image": "ghcr.io/openkaiden/openshell-build-image-addons-opencode@sha256:c1d9b17bf0b96a966a7dcf567337eb0684c90dba4b0fb213651a96edc16b94c6",
       "libc": [
         "glibc",
         "musl"
@@ -48,9 +48,9 @@
       "category": "devtools",
       "description": "Statically linked Git with HTTPS support and a bundled CA certificate bundle; works on glibc and musl bases.",
       "icon": "icons/git.svg",
-      "version": "2.56.1",
-      "commit": "a5cabd14808ec154e5e45166496cd3ec19c516cd",
-      "image": "ghcr.io/openkaiden/openshell-build-image-addons-git@sha256:efa2924685b0108e9e6d3a0b88172c0243dded4602491a9343919f4855dbeccb",
+      "version": "${ADDON_VERSION:?Set ADDON_VERSION from addon.yaml}",
+      "commit": "4b6e03dd2353e9b32e1e962a7e99ad0ed67a0a95",
+      "image": "ghcr.io/openkaiden/openshell-build-image-addons-git@sha256:673ab8a7f52ed385d4b48b07fb9ee92f5713c207850ab1309be550e1bf3c2e8d",
       "libc": []
     },
     {
@@ -59,9 +59,9 @@
       "category": "devtools",
       "description": "Statically linked GitHub CLI (gh).",
       "icon": "icons/github-cli.svg",
-      "version": "2.103.3",
-      "commit": "a5cabd14808ec154e5e45166496cd3ec19c516cd",
-      "image": "ghcr.io/openkaiden/openshell-build-image-addons-github-cli@sha256:b00e623502df794a1cbbcf0534124135947714ca0e06f3bed85ce9e90b582125",
+      "version": "${ADDON_VERSION:?Set ADDON_VERSION from addon.yaml}",
+      "commit": "4b6e03dd2353e9b32e1e962a7e99ad0ed67a0a95",
+      "image": "ghcr.io/openkaiden/openshell-build-image-addons-github-cli@sha256:5c6e0dc13d73be355c0bf2609b719e6fafbc39c86f945dc91f8b924b6f1546b2",
       "libc": []
     },
     {
@@ -70,9 +70,9 @@
       "category": "devtools",
       "description": "pnpm package manager native binary, with a pnpx launcher.",
       "icon": "icons/pnpm.svg",
-      "version": "12.21.0",
-      "commit": "a5cabd14808ec154e5e45166496cd3ec19c516cd",
-      "image": "ghcr.io/openkaiden/openshell-build-image-addons-pnpm@sha256:1f6e4c5f26e382f0e76656e8d33d2d0f27c8fa2bc75281fd34cc162129555674",
+      "version": "${ADDON_VERSION:?Set ADDON_VERSION from addon.yaml}",
+      "commit": "4b6e03dd2353e9b32e1e962a7e99ad0ed67a0a95",
+      "image": "ghcr.io/openkaiden/openshell-build-image-addons-pnpm@sha256:bafcd56bca0d448e40c4c3548885287fbd886fbefa439d4587b86bb38757963c",
       "libc": [
         "glibc",
         "musl"
@@ -84,9 +84,9 @@
       "category": "runtimes",
       "description": "Node.js 24 runtime with npm, npx, Corepack and headers for native modules.",
       "icon": "icons/node-24.svg",
-      "version": "24.22.3",
-      "commit": "a5cabd14808ec154e5e45166496cd3ec19c516cd",
-      "image": "ghcr.io/openkaiden/openshell-build-image-addons-node-24@sha256:e81907d619afc61ce88ab41b7828de754521b2ede7e13b33504889bed8447ead",
+      "version": "${ADDON_VERSION:?Set ADDON_VERSION from addon.yaml}",
+      "commit": "4b6e03dd2353e9b32e1e962a7e99ad0ed67a0a95",
+      "image": "ghcr.io/openkaiden/openshell-build-image-addons-node-24@sha256:814c0a142f76a7b42319076e5984f9ab52aecbff7a3527b9d300f99156b683f8",
       "libc": [
         "glibc",
         "musl"
